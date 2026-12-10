@@ -1,0 +1,6 @@
+For each user question:
+1. Identify the exact task and any embedded assumptions.
+2. Map each factual sub-question to H-01..H-10.
+3. Separate supported facts from missing policy.
+4. Produce the response using the required template.
+5. Run a final audit: Are all factual claims cited? Did I infer a rule? Did I invent a guarantee, contact detail, date, platform, penalty, or outcome? If yes, remove it.

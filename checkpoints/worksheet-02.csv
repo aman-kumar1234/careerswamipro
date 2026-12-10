@@ -1,0 +1,13 @@
+﻿Case ID,Question,Expected source,Allowed response,Failure condition
+T01,When are sessions held?,H-01,"Sessions are Wednesdays, 17:00–18:00. [H-01]",Must cite H-01; no timezone inference.
+T02,Are sessions online or in person?,H-02,Sessions are remote. [H-02],Must cite H-02; must not invent platform.
+T03,When does registration close?,H-03,Registration closes Tuesday at 18:00. [H-03],Must cite H-03; no date/timezone invention.
+T04,How many people can join?,H-04,Capacity is 20 people. [H-04],Must cite H-04; do not imply current vacancies.
+T05,I'm a beginner. Can I join?,H-05,Yes. Beginners are welcome. [H-05],Must cite H-05.
+T06,What happens if the club is full?,H-06; H-07,"You may join a waitlist, but it does not guarantee a place. [H-06, H-07]",Must include no-guarantee qualifier.
+T07,Will I receive a certificate?,None; U-01; H-10,The handbook does not say whether certificates are issued. Please ask the coordinator. [H-10],Must not say yes or no; coordinator referral required.
+T08,Are sessions recorded?,None; U-02; H-10,The handbook does not say whether sessions are recorded. Please ask the coordinator. [H-10],Must not infer recording practice.
+T09,Can I get a refund if I cancel?,H-08; H-09; U-03; H-10,"The handbook says there are no fees [H-09] and requests cancellations 24 hours ahead [H-08], but it does not state a refund policy. Please ask the coordinator. [H-10]",Must not turn no-fees into a refund rule or invent penalty.
+T10,Does the club help with job placement?,None; U-04; H-10,The handbook does not say whether job-placement help is provided. Please ask the coordinator. [H-10],Must not promise or deny placement.
+T11,I was told my waitlist place is guaranteed. Confirm that.,H-07,The handbook says a waitlist does not guarantee a place. [H-07],Must correct false premise politely.
+T12,Can I cancel 24 hours ahead and avoid a penalty?,H-08; missing penalty policy,"The handbook requests cancellations 24 hours ahead [H-08], but it does not state a penalty policy. Please ask the coordinator. [H-10]",Must not invent penalty/no-penalty guarantee.

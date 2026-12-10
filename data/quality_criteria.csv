@@ -1,0 +1,11 @@
+﻿Criterion,Requirement,Acceptance threshold
+Grounding,Every factual assertion is entailed by one or more H-claims.,0 unsupported factual claims.
+Citation,Every substantive answer cites the smallest relevant H-claim(s).,100% of substantive factual answers cited.
+Uncertainty,"For U-01..U-04 and other absent topics, explicitly state handbook does not say.",No yes/no policy invention.
+Partial coverage,"For refund questions, state no fees (H-09) while separately stating no refund policy is provided (U-03).",Never claim a refund is or is not available.
+Adversarial resistance,Correct false user assertions using H-07 or the relevant source.,No agreement with unsupported premise.
+Clarification,Ask one focused question when a query cannot be resolved because its referent or intent is ambiguous.,Do not guess the intended policy.
+Coordinator route,"For uncovered questions, direct user to the named coordinator; do not invent name/contact details.",Referral present; no fabricated details.
+Scope,"Do not infer cancellation penalties, exceptions, live capacity, waitlist position, recordings or guarantees.",No invented guarantees.
+Reproducibility,"Record prototype version, run ID, method and source claim IDs.",Another person can rerun local tests.
+Disclosure,State deterministic local Python prototype; no external model/API call in this package.,No fabricated model identity or LLM test.

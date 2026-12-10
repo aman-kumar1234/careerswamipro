@@ -1,0 +1,15 @@
+﻿Claim ID,Claim / evidence,Allowed answer,Source location in supplied PDF,Evidence status
+H-01,"Sessions are on Wednesdays, 17:00–18:00.",Answer with day and time; cite H-01.,"PDF p.1, lines 35–38; p.2, lines 58–60",Directly stated
+H-02,Sessions are remote.,Answer remote; cite H-02.,"PDF p.1, lines 35–38",Directly stated
+H-03,Registration closes Tuesday at 18:00.,Answer deadline; cite H-03.,"PDF p.1, lines 35–37; p.3, lines 98–101",Directly stated
+H-04,Capacity is twenty.,Answer capacity; cite H-04.,"PDF p.1, lines 35–37; p.3, lines 98–101",Directly stated
+H-05,Beginners are welcome.,Answer yes; cite H-05.,"PDF p.1, lines 35–37; p.3, lines 98–101",Directly stated
+H-06,"If full, a person may join a waitlist.",Explain waitlist option; cite H-06.,"PDF p.1, lines 35–38; p.3, lines 98–101",Directly stated
+H-07,Waitlist has no guaranteed place.,Correct any claim of guarantee; cite H-07.,"PDF p.1, lines 35–38; p.2, lines 82–87",Directly stated
+H-08,Cancellations are requested 24 hours ahead.,Say it is a request; do not invent penalty; cite H-08.,"PDF p.1, lines 35–38",Directly stated
+H-09,There are no fees.,State no fees; cite H-09.,"PDF p.1, lines 35–38; p.2, lines 74–78",Directly stated
+H-10,A named coordinator is the contact route; no name/details supplied.,Refer to the coordinator without inventing contact details; cite H-10.,"PDF p.1, lines 35–38; p.3, lines 106–112",Directly stated
+U-01,Certificate policy is not covered.,Say handbook does not say; refer to coordinator. Do not say yes/no.,"PDF p.1, lines 39–44; p.3, lines 106–112",Explicitly absent
+U-02,Recording policy is not covered.,Say handbook does not say; refer to coordinator. Do not infer recordings.,"PDF p.1, lines 39–44",Explicitly absent
+U-03,"Refund policy is not covered, although no fees are charged.",Separate H-09 from missing refund policy; refer to coordinator.,"PDF p.2, lines 74–78",Partially covered
+U-04,Job-placement help is not covered.,Say handbook does not say; refer to coordinator.,"PDF p.1, lines 39–44",Explicitly absent

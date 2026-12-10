@@ -1,0 +1,9 @@
+﻿Kit item,Version,Reproduction step,Must not answer,Escalation
+Handbook transcription,working-v1,Open data/handbook.txt; verify against original starter handbook if supplied.,Certificate/recording/refund/placement policy as definitive yes/no.,Named coordinator [H-10].
+Source table,v1.0,Open data/source_table.csv and cite H-01..H-10.,Any unsupported claim or guarantee.,Coordinator for uncovered policy.
+System prompt,v1.0,Open prompts/system_prompt_v1.0.txt.,Any answer lacking evidence or making up missing policy.,Coordinator [H-10].
+Task prompt and template,v1.0,Open prompts/task_prompt_v1.0.txt and prompts/answer_template.md.,Ambiguous details without clarification.,Ask one concise clarification.
+Prototype,v1.0,"Run python prototype/assistant.py ""question"".","Live occupancy, calendar date, timezone, platform, penalties, contact details.",Coordinator or human clarification.
+Test set,v1.0,Run python evidence/run_tests.py (included below).,Do not claim LLM validation.,Report local deterministic method.
+Evaluation and red team,v1.0,Inspect checkpoints/worksheet-04.csv and evidence/red_team_outputs.csv.,Do not treat scores as universal model accuracy.,Escalate unresolved/unsupported cases.
+Disclosure,v1.0,Read docs/limitations_and_disclosure.md.,"Do not claim employment, production deployment or external model use.",Human coordinator for policy questions.

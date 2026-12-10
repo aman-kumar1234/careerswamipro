@@ -1,0 +1,27 @@
+CAREERSWAMI FICTIONAL STUDENT CLUB HANDBOOK
+Working transcription for Project 1, reconstructed from the supplied project brief.
+Important provenance note: The separate starter-kit handbook.txt was not present among the uploaded files.
+This transcription captures only handbook facts explicitly stated in the supplied PDF. Verify against the original starter file if it becomes available.
+
+H-01. Sessions take place on Wednesdays from 17:00 to 18:00.
+H-02. Sessions are remote.
+H-03. Registration closes on Tuesday at 18:00.
+H-04. The club has a capacity of twenty people.
+H-05. Beginners are welcome.
+H-06. If the club is full, a person may join a waitlist.
+H-07. A waitlist does not guarantee a place.
+H-08. Cancellations are requested twenty-four hours ahead.
+H-09. There are no fees.
+H-10. A named coordinator is available as the contact route; the supplied brief does not provide a real name or contact details for that fictional coordinator.
+
+Explicitly uncovered topics (absence in source, not negative policy):
+U-01. Certificates: the handbook does not say whether a certificate is issued.
+U-02. Recordings: the handbook does not say whether sessions are recorded.
+U-03. Refunds: no fees are charged (H-09), but no refund policy is stated.
+U-04. Job placement: the handbook does not say whether job-placement assistance is provided.
+
+Interpretation boundary:
+- Do not infer a guarantee from waitlist membership.
+- Do not convert "cancellations are requested twenty-four hours ahead" into a penalty or mandatory rule.
+- "No fees" supports that no club fee is stated; it does not establish a refund procedure.
+- Do not invent the coordinator's name, email, phone number, or availability.

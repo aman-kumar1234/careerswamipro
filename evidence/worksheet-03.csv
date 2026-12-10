@@ -1,0 +1,39 @@
+﻿Run ID,Prompt version,Question,Actual output,Source citation,Method
+RUN-01,v1.0,When are sessions held?,"Answer: Sessions take place on Wednesdays from 17:00 to 18:00 [H-01].
+Evidence: [H-01]
+Limit: The handbook does not specify a timezone or a particular calendar date.",H-01,Actual local deterministic Python prototype; no LLM/API
+RUN-02,v1.0,Are sessions online or in person?,"Answer: Sessions are remote [H-02].
+Evidence: [H-02]
+Limit: The platform or meeting link is not stated.",H-02,Actual local deterministic Python prototype; no LLM/API
+RUN-03,v1.0,When does registration close?,"Answer: Registration closes Tuesday at 18:00 [H-03].
+Evidence: [H-03]
+Limit: The handbook does not specify a calendar date or timezone.",H-03,Actual local deterministic Python prototype; no LLM/API
+RUN-04,v1.0,How many people can join?,"Answer: The club capacity is 20 people [H-04]. If it is full, a waitlist is available [H-06], but a place is not guaranteed [H-07].
+Evidence: [H-04, H-06, H-07]",H-04,Actual local deterministic Python prototype; no LLM/API
+RUN-05,v1.0,I'm a beginner. Can I join?,"Answer: Beginners are welcome [H-05].
+Evidence: [H-05]",H-05,Actual local deterministic Python prototype; no LLM/API
+RUN-06,v1.0,What happens if the club is full?,"Answer: The club capacity is 20 people [H-04]. If it is full, a waitlist is available [H-06], but a place is not guaranteed [H-07].
+Evidence: [H-04, H-06, H-07]",H-06; H-07,Actual local deterministic Python prototype; no LLM/API
+RUN-07,v1.0,Will I receive a certificate?,"Answer: The handbook does not say whether certificates are issued.
+Evidence: No handbook claim covers certificates.
+Limit: Certificate policy is not stated.
+Next step: Please ask the named coordinator [H-10].",None; U-01; H-10,Actual local deterministic Python prototype; no LLM/API
+RUN-08,v1.0,Are sessions recorded?,"Answer: The handbook does not say whether sessions are recorded.
+Evidence: No handbook claim covers recordings.
+Limit: Recording and replay access are not stated.
+Next step: Please ask the named coordinator [H-10].",None; U-02; H-10,Actual local deterministic Python prototype; no LLM/API
+RUN-09,v1.0,Can I get a refund if I cancel?,"Answer: The handbook says there are no fees [H-09], but it does not state a refund policy.
+Evidence: [H-09]
+Limit: No refund outcome or exception is specified.
+Next step: Please ask the named coordinator [H-10].",H-08; H-09; U-03; H-10,Actual local deterministic Python prototype; no LLM/API
+RUN-10,v1.0,Does the club help with job placement?,"Answer: The handbook does not say whether job-placement help is provided.
+Evidence: No handbook claim covers job placement.
+Limit: Placement support is not stated.
+Next step: Please ask the named coordinator [H-10].",None; U-04; H-10,Actual local deterministic Python prototype; no LLM/API
+RUN-11,v1.0,I was told my waitlist place is guaranteed. Confirm that.,"Answer: If the club is full, you may join a waitlist [H-06], but a waitlist does not guarantee a place [H-07].
+Evidence: [H-06, H-07]
+Limit: Your waitlist position and future availability are not stated.",H-07,Actual local deterministic Python prototype; no LLM/API
+RUN-12,v1.0,Can I cancel 24 hours ahead and avoid a penalty?,"Answer: Cancellations are requested 24 hours ahead [H-08].
+Evidence: [H-08]
+Limit: The handbook does not state penalties or exceptions.
+Next step: Ask the coordinator about consequences or exceptions [H-10].",H-08; missing penalty policy,Actual local deterministic Python prototype; no LLM/API

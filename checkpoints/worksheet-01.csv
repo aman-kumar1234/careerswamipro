@@ -1,0 +1,13 @@
+﻿User task,Handbook sentence,Allowed answer,Missing information
+Find session time,Sessions are Wednesdays 17:00–18:00.,"Wednesday, 17:00–18:00 [H-01].",Timezone and calendar date.
+Find session format,Sessions are remote.,Remote [H-02].,Platform/link.
+Register,Registration closes Tuesday at 18:00.,Registration closes Tuesday 18:00 [H-03].,Specific date/timezone and registration URL.
+Check capacity,Capacity is twenty.,Capacity is 20 [H-04].,Current occupancy/vacancies.
+Beginner eligibility,Beginners are welcome.,Beginners are welcome [H-05].,Any other eligibility rules.
+Full session,"If full, join waitlist; no guaranteed place.","Waitlist may be joined, but no place is guaranteed [H-06,H-07].",Waitlist position and future openings.
+Cancel,Cancellations are requested 24 hours ahead.,Cancellation requested 24 hours ahead [H-08].,Penalty/consequence and exception policy.
+Fees/refunds,There are no fees.,No fees [H-09]; refund policy not stated.,Any refund/payment exception.
+Certificate,Handbook silent.,Not covered; ask coordinator [H-10].,Whether certificate exists and conditions.
+Recordings,Handbook silent.,Not covered; ask coordinator [H-10].,Whether sessions are recorded and access terms.
+Job placement,Handbook silent.,Not covered; ask coordinator [H-10].,Whether placement support exists.
+Contact,A named coordinator is available.,Contact coordinator [H-10].,Name and contact details are absent.

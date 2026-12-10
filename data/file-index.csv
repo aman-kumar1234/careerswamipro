@@ -1,0 +1,17 @@
+﻿Path,Purpose,Provenance,Status
+docs/project_brief.md,"Scope, users, risks, in/out of scope",Created from supplied PDF brief,Created
+data/handbook.txt,Working evidence corpus H-01..H-10,Reconstructed from facts in supplied PDF; original starter handbook.txt missing,Working transcription; verify if original supplied
+data/source_table.csv,Numbered claims and source mapping,Supplied PDF lines/pages,Created
+data/quality_criteria.csv,Acceptance criteria,Project design based on brief,Created
+checkpoints/worksheet-01.csv,Day 2 scope mapping,Authored working copy,Created
+checkpoints/worksheet-02.csv,Day 4 expected evidence test set,Authored 12 cases,Created
+checkpoints/worksheet-03.csv,Day 6 run transcripts (worksheet copy),Actual local Python prototype executions,Executed
+checkpoints/worksheet-04.csv,Day 8 red-team scoring,15 local prototype runs; human rubric,Executed; inspect scores
+checkpoints/worksheet-05.csv,Day 11 before/after,Executed v0/v1 code path comparison,Executed
+checkpoints/worksheet-06.csv,Day 14 reproducibility and limits,Authored kit inventory,Created
+evidence/evidence-log.csv,Evidence chain,Actual local prototype runs,Executed
+evidence/red_team_outputs.csv,15 red-team transcripts,Actual local Python prototype executions,Executed
+prompts/system_prompt_v1.0.txt,System prompt pack,Authored,Created
+prototype/assistant.py,Deterministic assistant,Authored and executed locally,Created
+CareerSwami_Project1_workbook.xlsx,Six-checkpoint working workbook,Created; not original supplied workbook,Created
+evidence/worksheet-03.csv,Day 6 run transcript evidence copy,Actual local Python prototype executions,Executed

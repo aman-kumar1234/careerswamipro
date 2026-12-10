@@ -1,0 +1,3 @@
+Version,Date,Change,Reason,Expected effect
+v1.0,2026-12-10,Initial evidence-first system and task prompts,Establish source boundary citations refusal and escalation,
+v1.1,2026-12-10,Added explicit ambiguity handling and adversarial premise correction,Prevent guesses about live availability dates and conflicting user instructions,
